@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://smartfindsfinding-collab.github.io/homecrafthub/sitemap.xml
